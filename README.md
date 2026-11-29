@@ -11,6 +11,22 @@ A webcam-controlled arcade game built with **Python**, **Pygame**, **OpenCV**, a
 - Player name entry screen, animated HUD, and pause control.
 - Camera inference runs in a background thread so tracking does not block the Pygame loop.
 
+## Demo
+
+### Gameplay video
+
+[Watch the gameplay recording](<demo/Screen%20Recording%202026-11-29%20104818.mp4>)
+
+### Screenshots
+
+#### Welcome screen
+
+![Neon Fruit Ninja gameplay](<demo/Screenshot%202026-11-29%20104700.png>)
+
+#### Game view
+
+![Neon Fruit Ninja game view](<demo/Screenshot%202026-11-29%20104833.png>)
+
 ## Requirements
 
 - Python 3.10 or 3.11 (64-bit recommended for MediaPipe compatibility)
@@ -57,12 +73,12 @@ The camera panel stays visible in the upper-right corner. It shows the mirrored 
 
 ## Controls and tuning
 
-| Input | Action |
-| --- | --- |
+| Input     | Action                                |
+| --------- | ------------------------------------- |
 | Type name | Enter player name on the start screen |
-| Enter | Start the game |
-| P | Pause or resume |
-| Esc | Quit |
+| Enter     | Start the game                        |
+| P         | Pause or resume                       |
+| Esc       | Quit                                  |
 
 The default webcam index is `0` in `main.py`. If the wrong camera opens, change `CAMERA_INDEX` to `1` or another available device index.
 
